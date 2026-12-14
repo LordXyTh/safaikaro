@@ -3810,10 +3810,6 @@ Term break treatment, canteens, hostel blocks and the post monsoon dengue pass.
 
 Warehouses, godowns and factories: bait stations mapped to racking, shutter gaps, a dated record per visit.
 
-### Pest control contract Karachi
-
-Monthly, two monthly or quarterly visits, with the cadence written into the quote.
-
 ### Fumigation certificate Karachi
 
 What the treatment record lists, and what a monitoring-only visit gets instead.
@@ -3854,7 +3850,7 @@ ScopeWhat is treated and what is excluded, in writing, with roof and basement na
 
 ZonesItemised by zone: pantries, washrooms, drains, shafts, store rooms, cable trays.
 
-CadenceVisit dates or interval, set at the survey. Contracts run monthly, two monthly or quarterly.
+CadenceVisit dates or interval, set at the survey.
 
 RecordsA dated record of every visit. A visit that only monitors gets a visit record, not a treatment certificate.
 
@@ -4010,9 +4006,9 @@ Larvicide at roof tank surrounds, courtyards, planters and blocked drains, plus 
 
 Premises, date, chemicals, areas treated, technician, stamp and next treatment date. A dated, stamped treatment record after each treatment, which businesses keep on file. Monitoring-only visits get a visit record.
 
-### AMC and monthly contracts, quoted after survey
+### Repeat visits, quoted after the survey
 
-A monthly pest control contract or quarterly annual maintenance contract, with an accurate record of each visit and a certificate after completed pest treatment. See what a pest control contract in Karachi covers, the cadence options and what moves the price.
+If you want visits on a fixed rhythm, read about monthly pest control contracts: the cadence options, the visit record and what moves the price.
 
 AI-generated illustration of a commercial pest inspection.
 
@@ -4046,7 +4042,7 @@ On signing, a 50 percent advance books your dates and locks the team. That is wh
 
 When the work is done we walk the building with you zone by zone. The balance is due on completion after that walkthrough. The certificate is issued the same day for a single-visit treatment; for a multi-zone Full Building job, it is issued at that final walkthrough.
 
-Our payment policy, in fullCommercial jobs and annual contracts are quoted after a Rs 1,000 site survey, confirmed with a written quotation agreement, valid for 15 days from the date issued. 50 percent advance on signing schedules the job. The balance is due on completion, after a joint walkthrough. The certificate is issued the same day for a single-visit treatment, or at that final walkthrough for a multi-zone Full Building job.
+Our payment policy, in fullCommercial jobs are quoted after a Rs 1,000 site survey, confirmed with a written quotation agreement, valid for the period stated on it. 50 percent advance on signing schedules the job. The balance is due on completion, after a joint walkthrough. The certificate is issued the same day for a single-visit treatment, or at that final walkthrough for a multi-zone Full Building job.
 
 ✓ Site survey Rs 1,000, then a written quote
 
@@ -4064,7 +4060,7 @@ What it costs
 
 ## Commercial Work Is Priced After the Survey, Not From a Rate Card
 
-A single shop unit and a five floor building with a basement are not the same job, and no published table can honestly price both. So we do not publish one. Every commercial job and every annual maintenance contract is priced after the Rs 1,000 site survey, and the number reaches you in writing.
+A single shop unit and a five floor building with a basement are not the same job, and no published table can honestly price both. So we do not publish one. Every commercial job is priced after the Rs 1,000 site survey, and the number reaches you in writing.
 
 What the survey settles: how many floors and zones, what pest pressure is actually present, how much access we get and when, whether the roof and basement are in scope, and whether finish work is bundled in. That is what moves the price, so that is what we look at before quoting.
 
@@ -4123,15 +4119,15 @@ FAQs
 
 What does commercial pest control in Karachi include?
 
-SafaiKaro commercial pest control in Karachi covers offices, shops, plazas, bank branches, warehouses and schools. One visit treats cockroaches, ants and crawling insects with gel bait plus residual spray; rodent and termite work are itemised on the same zone by zone quotation. Every job starts with a site survey (Rs 1,000) and a written quotation, and ends with a fumigation certificate for the premises. Ongoing cover runs on a monthly, two monthly or quarterly contract, set at the survey. WhatsApp +92 336 2304666 with the building address and floor count and we will confirm a survey slot.
+SafaiKaro commercial pest control in Karachi covers offices, shops, plazas, bank branches, warehouses and schools. One visit treats cockroaches, ants and crawling insects with gel bait plus residual spray; rodent and termite work are itemised on the same zone by zone quotation. Every commercial job starts with a site survey and a written quotation, and ends with a fumigation certificate for the premises. Repeat visits are set at the survey and written into the quote. WhatsApp +92 336 2304666 with the building address and floor count and we will confirm a survey slot.
 
 How do you quote a commercial pest control job in Karachi?
 
-Commercial jobs and annual contracts are quoted after a Rs 1,000 site survey. We walk the premises with you, count the floors and zones, check the roof, basement, shafts and drains, and note access and timing constraints. The quotation then comes in writing, itemised by zone, so there is no ambiguity about what is covered.
+Commercial jobs are quoted after a site survey. We walk the premises with you, count the floors and zones, check the roof, basement, shafts and drains, and note access and timing constraints. The quotation then comes in writing, itemised by zone, so there is no ambiguity about what is covered.
 
 Do you take an advance payment for commercial work?
 
-Yes. Once the written quotation agreement is signed, a 50 percent advance schedules the job. The balance is due on completion, after a joint walkthrough of the premises with you, and the certificate is issued the same day for a single-visit treatment, or at that final walkthrough for a multi-zone Full Building job. This applies to commercial jobs and annual contracts, not to single visit residential treatments.
+Yes. Once the written quotation agreement is signed, a 50 percent advance schedules the job. The balance is due on completion, after a joint walkthrough of the premises with you, and the certificate is issued the same day for a single-visit treatment, or at that final walkthrough for a multi-zone Full Building job. This applies to commercial jobs, not to single visit residential treatments.
 
 Do we get a fumigation certificate for the building?
 
@@ -4139,7 +4135,7 @@ Yes, after every commercial pest treatment. The certificate is issued the same d
 
 How often should a commercial property be treated?
 
-Offices, retail shops, plazas and bank branches are usually quarterly. Warehouses and godowns sit in between at roughly every two months, depending on stock movement. Schools treat during term breaks and again after the monsoon. Cadence is set at the survey and runs on an annual maintenance contract.
+Offices, retail shops, plazas and bank branches are usually quarterly. Warehouses and godowns sit in between at roughly every two months, depending on stock movement. Schools treat during term breaks and again after the monsoon. Cadence is set at the survey and written into the quote.
 
 Can you treat a whole building including the roof and basement?
 
@@ -8106,6 +8102,10 @@ September 2026
 
 Commercial cleaning is a periodic, scoped deep clean carried out by a vendor on a fixed schedule (one-off, weekly, monthly or quarterly) and billed per visit or contract. Janitorial services mean daily on-site cleaning staff who handle routine tidying, restocking and waste every working day, billed as ongoing staffing cost. They are not the same purchase, and a lot of confused quote comparisons in Karachi come from treating them as interchangeable. This guide sets out the scope, cost structure and buying questions for each, and where SafaiKaro's own commercial cleaning service fits.
 
+Want a periodic clean quoted? Every commercial job starts with a site survey, which costs Rs 1,000 and is not adjusted against the job. A written quotation follows the visit.
+
+Book a site survey →
+
 Straight answer up front: SafaiKaro quotes one-off and periodic commercial cleaning for offices, shops and shared building areas in Karachi. SafaiKaro does not provide daily janitorial staffing. If your business needs a full-time or part-time cleaner on-site every day, that is a separate staffing arrangement and this guide will tell you what to look for when you source it.
 
 ## What Is Commercial Cleaning (Periodic Deep Clean)?
@@ -12043,24 +12043,22 @@ Post construction cleaning, Karachi
 
 # Post Construction Cleaning in Karachi
 
-We clean finished sites before handover. Construction dust, bonded residue and loose debris are three different jobs and we quote them that way, we work in accessible areas, and every visit ends with a written handover checklist.
+Handover and post renovation cleaning for offices, shops, clinics, warehouses and flats. Dust, bonded residue and loose debris are quoted as three separate jobs, and every visit ends with a written handover checklist.
 
-WhatsApp for a handover quoteCall 0336 2304666
+Book a site surveyCall 0336 2304666
 
-Send your handover date first, because we schedule the survey and the clean against it. Working days and hours are agreed at the survey or before booking.
+Every commercial job starts with a site survey. Send your handover date first, because the survey and the clean are scheduled against it.
 AI-generated illustration
 
 ## What is post construction cleaning in Karachi?
 
-Post construction cleaning is the clean between the end of building or renovation work and the day people move in. It deals with three different problems: construction dust that keeps settling out of the structure, residue bonded to surfaces such as cement splash, grout haze and adhesive, and loose debris left by the trades. We work in accessible areas, at floor level and normal reach, and hand over a written checklist of what we cleaned and what we left out.
+Post construction cleaning is the clean between the end of building or renovation work and handover. It covers three separate jobs: construction dust, residue bonded to surfaces, and loose debris. SafaiKaro works in accessible areas at floor level and ends the visit with a written handover checklist.
 
-This page is for offices, shops, clinics, warehouses and flats being handed over in Karachi. Two cleans is the normal pattern when trades are still on site; one is enough when the site is closed and finished.
+What the job includes
 
-Three different jobs
+## What a SafaiKaro post construction cleaning job includes
 
-## Dust, residue and debris are not the same work
-
-A single line saying cleaning after construction hides three tasks that take different time and different methods. Pricing them separately is what stops an argument at handover.
+A single line saying cleaning after construction hides three tasks that take different time and different methods: dust removal, surface residue work and debris collection. They are quoted separately so handover has no argument about what was in scope.
 
 01
 ### Construction dust
@@ -12147,13 +12145,13 @@ How it works
 
 WhatsApp us the broad area, covered area, number of floors, whether the lift is working, the stage the site is at, the handover date and whether water and power are connected.
 
-### We survey where it is needed
+### Book the site survey
 
-Larger or unfinished sites get a short walk through, because debris volume, residue and floor finishes are hard to judge from a message. Small finished spaces we can often quote from photos.
+We walk the site with your supervisor. Debris volume, residue and floor finishes are hard to judge from a message, and the survey is where the access slot, the stacking point and the rough clean or final clean pattern are settled.
 
-### Agree the pattern and the scope
+### Review the written quotation
 
-One final clean, or a rough clean during the tail of the works plus a final clean before handover. The survey decides that from the stage the trades are at, and the schedule is agreed there. The written quotation lists the work, the access assumptions and the exclusions. Our own team does the work.
+It lists the work by area, the access assumptions, the visit dates, the exclusions and the payment stages. Forward it to your owner or contractor before you decide.
 
 ### We clean, then walk the checklist
 
@@ -12179,11 +12177,57 @@ FinishesTile, wood, stone, glass area and painted surfaces, because they decide 
 
 DeadlineThe handover date, and whether the building can be closed while we clean.
 
+Every commercial job starts with a site survey, which costs Rs 1,000 and is not adjusted against the job. A written quotation follows the visit and lists zones, method, preparation, schedule, price and exclusions.
+
+How to compare quotes
+
+## How to compare post construction cleaning quotes
+
+Put three quotes side by side on these rows. A quote that leaves a row blank is leaving the argument for handover day.
+
+CompareWhat a SafaiKaro quote states
+
+ScopeDust, residue and debris listed as separate work, with what is excluded named in writing.
+
+Zones and floorsItemised by floor and room type: bedrooms, washrooms, kitchen units, balconies, store rooms, staircases and common lobbies.
+
+VisitsA rough clean and a final clean listed as separate dated visits, or one final clean, with the reason for the choice.
+
+RecordsA written, area by area handover checklist agreed at the walk-through. It is a work record, not a certificate.
+
+Re-treat termsExclusions are in your quote. The 90-day re-treatment guarantee is for pest treatment; what happens when an area is not accepted at the walk-through is written into the quote before work starts.
+
+Access windowGate pass, service lift slot, working hours and water and power agreed before the crew arrives.
+
+PaymentWhen payment is due and in what stages, stated before work starts. No hidden charges.
+
+Who does the workOur own team does the work.
+
+Forward to your owner on WhatsApp
+
+Questions for any vendor
+
+## How to choose a post construction cleaning company in Karachi
+
+Ask these before you sign with anyone, including us. The answers should come in writing.
+
+Will you see the site before you quote? Debris, residue and floor finishes cannot be priced from a message.
+
+Which marks will you leave, and will you write them down? A vendor who promises every mark off has not looked at the surface.
+
+Who arranges the gate pass, the service lift slot, tanker water and the generator? In a tower these decide the working hours more than the crew does.
+
+Where does the bagged debris go, and who removes it? Stacking on site and taking it away are different jobs.
+
+Are the rough clean and the final clean separate lines with dates? If other trades are still working, one clean will not hold.
+
+Other cleaning scopes: commercial cleaning services in Karachi, office cleaning in Karachi and commercial kitchen cleaning in Karachi.
+
 ## Handover date coming up?
 
-Send the broad area, covered area, floor count, lift status and the stage the site is at. Say if debris is still on site, so we agree the bagging and stacking point before the visit.
+Book the site survey and send the broad area, covered area, floor count and handover date. The survey costs Rs 1,000 and a written quote follows the visit.
 
-Send site details on WhatsApp
+Book a site survey
 
 Questions contractors and owners ask
 
@@ -12211,10 +12255,10 @@ What is on the handover checklist?
 A written area by area list: what we cleaned, what we deliberately left out and why, and any damage or missing fitting we noticed, recorded as an observation. We walk it through and agree it with your site contact before we leave. It is a work record between SafaiKaro and you, not a certificate, an inspection result or an approval of the building.
 
 Which areas of Karachi do you cover for post construction cleaning?
-SafaiKaro takes handover and post renovation work across Karachi, subject to the site's location, size and handover date. Send the broad area on WhatsApp with the covered area and the handover date, and we confirm whether we can take the job before arranging a survey. We quote from photos or a walk through, so a visit is always planned in advance.
+SafaiKaro takes handover and post renovation work across Karachi, subject to the site's location, size and handover date. Send the broad area, covered area and handover date on WhatsApp. We confirm whether we can take the job, then book the site survey, which always comes before the written quotation.
 
 📱
-📱 WhatsApp for a quoteGet a quote
+Call📱 Book a site survey
 
 ---
 
@@ -12371,7 +12415,7 @@ TITLE: Termite Treatment in Karachi: Deemak Ka Ilaj from Rs 13,000
 
 # Termite Treatment in Karachi: Deemak Ka Ilaj from Rs 13,000, 90-Day Guarantee
 
-Termite fumigation in Karachi ka matlab hai drill-and-inject treatment: technician deewar aur farsh ke join par holes drill karke soil mein termiticide inject karta hai, phir infested lakdi ko treat karta hai. SafaiKaro yeh Rs 13,000 se karta hai (100 sq yd tak), 90-day guarantee ke saath. Same-day slot DHA, Clifton, PECHS, Bahadurabad aur Saddar mein.
+Termite treatment in Karachi means drill-and-inject soil treatment, not gas fumigation: the technician drills along the wall-floor junction, injects termiticide into the soil and treats infested wood. SafaiKaro does this termite control from Rs 13,000 (up to 100 sq yd) with a 90-day re-treatment guarantee. Same-day slot in DHA, Clifton, PECHS, Bahadurabad and Saddar.
 
 WhatsApp karein, slot aur price confirm karein →
 
@@ -12381,13 +12425,13 @@ Ya call karein: 0336 2304666
 ✓ Price Confirmed Before Work
 ✓ Holes Sealed Same Day
 
-## Termite fumigation in Karachi: kya hota hai
+## Termite treatment in Karachi: kya hota hai (termite fumigation nahi)
 
 Log isse "termite fumigation" kehte hain, lekin deemak (termite, دیمک) ke liye gas ya fog wali fumigation nahi hoti. Fumigation ka matlab hai band jagah mein gas chhodna. Spray ka matlab hai surface par dawa. Deemak ka asal treatment drill-and-inject hai, kyunki colony zameen ke andar rehti hai, lakdi mein nahi.
 
 Karachi ke gharon mein jo deemak milti hai woh subterranean hai: Coptotermes aur Odontotermes species, jo mitti mein colony banati hain aur slab ki daraaron, expansion joints aur pipe ke suraakh se upar aati hain. Aap ko deewar par mitti ki naali (mud tube) ya darwaze ke frame mein khokhli lakdi nazar aati hai. Queen aur colony neeche hoti hai.
 
-Is liye treatment ka target soil hai. Technician wall-floor junction ke saath har 12 inch par lagbhag 12 mm ka hole drill karta hai, us mein non-repellent termiticide inject karta hai, aur phir darwaze, chaukhat, kitchen cabinets aur almari ki infested lakdi par surface treatment karta hai. Holes usi din cement se seal ho jaate hain.
+Gas ya fog wali general fumigation cockroach aur makhi jaise pests ke liye hai; woh fumigation services page par hai. Is liye deemak ke treatment ka target soil hai. Technician wall-floor junction ke saath har 12 inch par lagbhag 12 mm ka hole drill karta hai, us mein non-repellent termiticide inject karta hai, aur phir darwaze, chaukhat, kitchen cabinets aur almari ki infested lakdi par surface treatment karta hai. Holes usi din cement se seal ho jaate hain.
 
 ### At a glance
 
@@ -12404,6 +12448,18 @@ PrepFurniture deewar se hata dein, almari aur kitchen cabinets ka neechla hissa 
 AreasSame-day: DHA, Clifton, PECHS, Bahadurabad, Saddar. Baqi Karachi: next available slot
 
 WhatsApp karein, aaj hi slot confirm hoga →
+
+## Termite treatment: existing building vs pre-construction
+
+Termite treatment ke do alag kaam hain, aur dono ka tareeqa aur price alag hai. Pehle apni situation chunein.
+
+Aap ki situationTreatmentPrice kaise lagti hai
+
+Ghar, flat ya office bana hua hai aur deemak nazar aa rahi haiDrill-and-inject: wall-floor junction par holes, soil mein termiticide, infested lakdi ka wood treatment, holes usi din seal. Yeh isi page ka kaam hai.Property size tier, Rs 13,000 se Rs 37,000 tak
+
+Plot ya ghar ban raha hai, slab abhi nahi dalaSlab se pehle soil treatment, taake building ke neeche pehle se rukawat ho. Pre-construction termite treatment page par tafseel hai.Us page par alag rate, is page ke tiers nahi
+
+Ghar ban chuka ho aur deemak abhi nazar na aa rahi ho, tab bhi technician inspection par mud tube aur khokhli lakdi dekhta hai; agar kuch na mile toh aap ko wahi bata diya jata hai. Signs aur Karachi ke mausam ke liye deemak ka mausam aur deemak ka ilaj posts dekhein.
 
 ## Termite treatment cost / termite fumigation service price
 
